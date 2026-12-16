@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the associated article."
+title: "HDD: Event-Driven Partial Offloading in UAV-Assisted Vehicular Edge Computing: A Node-Conditioned Hierarchical Reinforcement Learning Approach"
+type: software
+authors:
+  - name: "HDD Project"
+version: 0.1.0
+date-released: 2026-12-16
+license: MIT
+repository-code: "https://github.com/CoderHenan/HDD"
+keywords:
+  - vehicular edge computing
+  - UAV-assisted communications
+  - partial offloading
+  - event-driven scheduling
+  - hierarchical deep reinforcement learning

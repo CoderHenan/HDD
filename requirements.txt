@@ -1,0 +1,3 @@
+# Released baseline modules import PyTorch through the shared action-space helpers.
+numpy>=1.24
+torch>=2.0
